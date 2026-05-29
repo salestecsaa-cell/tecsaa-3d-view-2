@@ -1,0 +1,10 @@
+node_modules
+.git
+.github
+docs
+*.md
+.gitignore
+.prettierignore
+renovate.json
+eslint.config.mjs
+tsconfig.json
